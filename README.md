@@ -36,3 +36,23 @@
 **Otvoriti datoteku → Timeline → odabrati stariju verziju ili koristiti Git Checkout.**
 # 16. Na koji način možeš provjeriti status projekta i koje datoteke su izmijenjene?
 **U Source Control panelu – prikazuje sve promijenjene datoteke.**
+
+# gitHub_Matej364_vjezba_dva
+
+# Assets
+**Najvažniji folder, tu ide sav naš sadržaj (skripte, scene, prefabi, modeli, teksture, zvukovi...), sve što vidimo u Unity editoru dolazi odavde**
+# Library
+**Unityjev cache i generirani fajlovi, ubrzava rad editora, ne vezionira se i ako se obriše, unity će ga ponovno napraviti**
+# Logs
+**Logovi rada Unity Editora, koristimo za debug ako se unity sruši**
+# ProjectSettings
+**Sve postavke projekta, Build settings, input, graphics, quality, tags & layers..., važno za dijeljenje projekta s drugima**
+# Temp
+**Privremeni fajlovi tijekom rada, Može se sigurno obrisati**
+# UserSettings
+**postavke specifične za naše računalo, npr. layout editora, obično se ne dijeli timu**
+# .vsconfig
+**Konfiguracija za Visual Studio (ne VS Code), kaže koje wokloadove treba imati instalirane**
+# .gitignore
+**koristi se kako se repozitorij ne puni smećem, da se izbjegnu konflikti među developerima, da repozetorij bude manji i čišći**
+**Ignorira: Library, Temp, Logs, Obj, Build, UserSettings,...**
